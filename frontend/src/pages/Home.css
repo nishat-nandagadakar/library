@@ -1,0 +1,128 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+background:#fff0f7;
+}
+
+.home{
+padding:30px;
+}
+
+.hero{
+text-align:center;
+margin-bottom:40px;
+animation:fadeIn 1.5s ease;
+}
+
+.hero h1{
+font-size:50px;
+color:#ff2f86;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:18px;
+color:#555;
+}
+
+.book-container{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.book-card{
+background:white;
+padding:25px;
+border-radius:20px;
+box-shadow:
+0 8px 25px rgba(255,47,134,.15);
+
+transition:.4s;
+position:relative;
+overflow:hidden;
+}
+
+.book-card:hover{
+transform:
+translateY(-10px)
+scale(1.04);
+
+box-shadow:
+0 15px 35px rgba(255,47,134,.35);
+}
+
+.book-card::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+height:5px;
+width:100%;
+background:#ff2f86;
+}
+
+.book-icon{
+font-size:50px;
+text-align:center;
+margin-bottom:15px;
+animation:float 2s infinite;
+}
+
+.book-card h2{
+text-align:center;
+color:#ff2f86;
+margin-bottom:10px;
+}
+
+.book-card p{
+margin:8px 0;
+color:#555;
+font-size:15px;
+}
+
+.book-card button{
+width:100%;
+padding:12px;
+margin-top:15px;
+background:#ff2f86;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+font-size:16px;
+transition:.3s;
+}
+
+.book-card button:hover{
+background:#d6006f;
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(-30px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@keyframes float{
+0%{
+transform:translateY(0);
+}
+50%{
+transform:translateY(-8px);
+}
+100%{
+transform:translateY(0);
+}
+}
